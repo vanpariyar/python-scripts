@@ -1,0 +1,9 @@
+.env
+.venv/
+logs/*
+!logs/.gitkeep
+__pycache__
+*.pyc
+users_export.csv
+spam_users.csv
+remaining_users_review.csv

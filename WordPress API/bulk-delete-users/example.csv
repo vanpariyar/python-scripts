@@ -1,0 +1,3 @@
+user_id,username,email,roles
+101,spamuser1,spam1@example.com,subscriber
+102,spamuser2,spam2@example.com,subscriber
